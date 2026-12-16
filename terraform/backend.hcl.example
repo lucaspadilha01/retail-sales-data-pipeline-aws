@@ -1,0 +1,5 @@
+# Copie para backend.hcl (ignorado pelo Git) e preencha
+bucket  = "meu-terraform-state"
+key     = "retail-sales/terraform.tfstate"
+region  = "us-east-1"
+encrypt = true

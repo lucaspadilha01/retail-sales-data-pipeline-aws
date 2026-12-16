@@ -1,0 +1,11 @@
+# credenciais e estado
+.aws/
+.env
+*.tfvars
+backend.hcl
+*.tfstate*
+.terraform/
+# dados (ver README)
+data/
+__pycache__/
+.ipynb_checkpoints/
